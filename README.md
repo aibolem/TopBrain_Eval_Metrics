@@ -1,5 +1,12 @@
 # TopBrain 🔝🧠 Evaluation Metrics
 
+[<img width="1800" height="360" alt="image" src="https://github.com/user-attachments/assets/e0b915d1-16ad-4fd0-849d-ce0307bacbe0" />
+](https://topbrain2025.grand-challenge.org/)
+
+
+[<img width="80" height="126" alt="image" src="https://github.com/user-attachments/assets/4eb73bd9-f665-46dc-b496-949a017744e9" />
+](https://cowbenchmark.github.io/)
+
 This repo contains the package to compute the evaluation metrics for the [**TopBrain 2025**](https://topbrain2025.grand-challenge.org) and [**2026 challenge**](https://topbrain2026.grand-challenge.org) on grand-challnge (GC).
 
 ## `topbrain25_eval` package
